@@ -32,7 +32,7 @@ We'll go through this bottom to top to avoid context switching as we progress. I
 
 We state that the resource pack is designed for Minecraft 1.12.2 and give it a succinct description. The resource pack selection GUI does not provide much space for text, so we keep it short and sweet. The formatting code `§e§o` represents yellow and italicized, respectively. Order is important. That part should stand out to remind users that simply activating the resource pack is not enough. Strata can only create things when the game starts.
 
-Next, we'll need a texture for our cowstone and resource pack. Let's use [[/images/Your-First-Stone/cowstone.png|cowstone.png]] for `cowstone.png` and `pack.png`.
+Next, we'll need a texture for our cowstone and resource pack. Let's use [[/images/Your-First-Block/cowstone.png|cowstone.png]] for `cowstone.png` and `pack.png`.
 
 With our resource pack framework in place and cowstone texture ready to go, let's get started on the file which makes the magic happen. Create `.../resourcepacks/StrataCowstone/assets/strata/config/strata/tiledata/strata/cowstone.txt`. The file can be named anything and be located in any subdirectory under the last `strata`. Although there looks to be a lot of redundancy around the use of directories named `strata`, each one is important for different reasons. Let's go over that real quick.
 
