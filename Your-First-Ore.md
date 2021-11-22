@@ -1,4 +1,10 @@
+## Introduction
+
 Let's continue with unrealistic-but-educational content in the form of "omni ore"!
+
+This will be a block which looks like all of the ores because it drops all of the ores.
+
+## Instructions
 
 Create another resource pack with the following directory structure.
 
@@ -37,9 +43,9 @@ Finally, create `omni_ore.txt` with the contents
 ```
 ore omni_ore
 type stone
-# The sum of all individual ore hardnesses
+# The sum of individual ore hardnesses
 hardness 21.0
-# Normally harvestable with a diamond pickaxe (or better with mods)
+# Normally harvestable with a diamond pickaxe (at least)
 harvestLevel 3
 texture strata:blocks/omni_ore
 dropGroup.coal minecraft:coal
@@ -54,3 +60,9 @@ lang.en Omni Ore
 ```
 
 As before, please consult `.../docs/Strata.txt` for detailed documentation.
+
+## Test your understanding
+
+- Can you create an ore for mob drops?
+    - Bonus points if it sounds like the mob
+- Can you create copper ore using assets from 1.18?

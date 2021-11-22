@@ -1,4 +1,10 @@
+## Introduction
+
 Let's start with something whimsical and fun: cowstone!
+
+We'll create 
+
+## Instructions
 
 Since Strata can load tile data from resource packs, we'll do that to keep all of our new content together. This also makes it trivial to compress and distribute in the future. With Forge and Strata installed, prepare the following directory structure in the `resourcepacks` directory for the files to be created.
 
@@ -40,7 +46,7 @@ With our resource pack framework in place and cowstone texture ready to go, let'
 - `config/strata` matches Strata's on-disk configuration directory
 - `tiledata/strata` is for tile data specific to Strata
 
-NOTE: Unlike the first two, the last instance of `strata` under `tiledata` can be changed. Directory names here follow mod ID strings. Strata will only load tile data from directories with names that match active mod IDs. This organization should be leveraged so Strata does not create content using assets from inactive or removed mods. Because Strata cannot be deactivated, only uninstalled, it is safe and expected to put new content in `tiledata/strata` as Strata's mod ID is `strata`.
+_NOTE: Unlike the first two, the last instance of `strata` under `tiledata` can be changed. Directory names here follow mod ID strings. Strata will only load tile data from directories with names that match active mod IDs. This organization should be leveraged so Strata does not create content using assets from inactive or removed mods. Because Strata cannot be deactivated, only uninstalled, it is safe and expected to put new content in `tiledata/strata` as Strata's mod ID is `strata`._
 
 Returning our attention to `cowstone.txt` and its contents, copy and paste the following lines into the file.
 
@@ -58,3 +64,9 @@ lang.en Cowstone
 ```
 
 Rather than duplicating and maintaining tile data documentation here, please consult `.../docs/Strata.txt` (or in the repo) for an in-depth explanation of each line. This file is kept up-to-date, distributed with Strata, and unpacked on game load. Don't forget to check the game log files if you encounter issues.
+
+## Test your understanding
+
+- Can you add meaty or leathery fragments to cowstone?
+- Can you create geode blocks using assets from 1.18?
+    - Bonus points for sounds
