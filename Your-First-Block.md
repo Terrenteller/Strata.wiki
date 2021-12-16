@@ -2,7 +2,9 @@
 
 Let's start with something whimsical and fun: cowstone!
 
-We'll create 
+[[/images/Your-First-Block/cowstone_demo.png|cowstone_demo.png]]
+
+\* Milk ore not included.
 
 ## Instructions
 
@@ -36,7 +38,7 @@ We'll go through this bottom to top to avoid context switching as we progress. I
 }
 ```
 
-We state that the resource pack is designed for Minecraft 1.12.2 and give it a succinct description. The resource pack selection GUI does not provide much space for text, so we keep it short and sweet. The formatting code `§e§o` represents yellow and italicized, respectively. Order is important. That part should stand out to remind users that simply activating the resource pack is not enough. Strata can only create things when the game starts.
+We state that the resource pack is designed for Minecraft 1.12.2 and give it a succinct description. The resource pack selection GUI does not provide much space for text, so we keep it short and sweet. The formatting code `§e§o` represents yellow and italicized, respectively. Order is important. That part should stand out to remind users that simply activating the resource pack is not enough. Strata can only create things when the game starts. Be sure to save the file as UTF-8 otherwise the formatting code will not work.
 
 Next, we'll need a texture for our cowstone and resource pack. Let's use [[/images/Your-First-Block/cowstone.png|cowstone.png]] for `cowstone.png` and `pack.png`.
 
@@ -67,6 +69,8 @@ Rather than duplicating and maintaining tile data documentation here, please con
 
 ## Test your understanding
 
+- Can you add a face to the front and udders to the bottom?
+    - Hint: you'll need a different blockstate for those sides to point in the directions you expect
 - Can you add meaty or leathery fragments to cowstone?
 - Can you create geode blocks using assets from 1.18?
     - Bonus points for sounds

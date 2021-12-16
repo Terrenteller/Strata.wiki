@@ -2,7 +2,7 @@
 
 Let's continue with unrealistic-but-educational content in the form of "omni ore"!
 
-This will be a block which looks like all of the ores because it drops all of the ores.
+[[/images/Your-First-Ore/omni_ore_demo.png|omni_ore_demo.png]]
 
 ## Instructions
 

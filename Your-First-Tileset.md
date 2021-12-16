@@ -2,6 +2,8 @@
 
 In our final "your first" tutorial, let's make something serious: a deepslate tileset.
 
+[[/images/Your-First-Tileset/deepslate_demo.png|deepslate_demo.png]]
+
 Deepslate is a block introduced in Minecraft 1.17 that has several interesting aspects:
 
 - It can contain ores
@@ -144,8 +146,8 @@ textureUp strata:blocks/deepslate_top
 # These sound events come from a sounds.json in Strata's domain so they get the "strata:" prefix
 soundEvents strata:block.deepslate.break strata:block.deepslate.step strata:block.deepslate.place strata:block.deepslate.hit strata:block.deepslate.fall
 # This is a special blockstate provided by Strata.
-# All sides are randomly mirrored left/right with no rotation.
-blockstate strata:proto_cube_m
+# Sides are randomly mirrored left/right or inverted up/down with no rotation.
+blockstate strata:proto_cube_mi
 lang.en Deepslate
 # Pirate speak? Aye, lad!
 lang.en_pt Tough rock
@@ -216,12 +218,10 @@ lang.en Deepslate Brick Wall
 lang.en_pt Wall o' bricks o' tough rock
 ```
 
-Ternary types derive most information from their parent - a primary or secondary type - to reduce redundancy.
+Ternary types derive most information from their parent (a primary or secondary type) to reduce redundancy. Therefore, there is very little that needs to be defined.
 
 As always, consult `.../docs/Strata.txt` for detailed documentation.
 
 ## Test your understanding
 
-- Did you notice that this deepslate cannot be placed on its side?
-    - Unfortunately, Strata does not support this yet
 - Can you create a blackstone resource pack?
