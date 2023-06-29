@@ -6,7 +6,7 @@ Let's continue with unrealistic-but-educational content in the form of "omni ore
 
 ## Instructions
 
-Create another resource pack with the following directory structure.
+Create another resource pack with the following structure.
 
 ```
 resourcepacks
@@ -36,13 +36,13 @@ In a nearly identical `pack.mcmeta`, put
 }
 ```
 
-Unlike cowstone, we can't moooo-ch a texture off the game quite as easily... but you can from this tutorial! Let's use [[/images/Your-First-Ore/omni_ore.png|omni_ore.png]] for `pack.png` and `omni_ore.png`. 
+Use [[/images/Your-First-Ore/omni_ore.png|omni_ore.png]] for `omni_ore.png` and `pack.png`. 
 
-Finally, create `omni_ore.txt` with the contents
+Finally, create `omni_ore.txt` with
 
 ```
 ore omni_ore
-type stone
+tileType stone
 # The sum of individual ore hardnesses
 hardness 21.0
 # Normally harvestable with a diamond pickaxe (at least)
@@ -59,10 +59,11 @@ dropGroup.redstone minecraft:redstone 4-5
 lang.en Omni Ore
 ```
 
-As before, please consult `.../docs/Strata.txt` for detailed documentation.
+As before, consult `docs/Strata.txt` for detailed documentation.
 
-## Test your understanding
+## Try it out
 
 - Can you create an ore for mob drops?
-    - Bonus points if it sounds like the mob
+    - Bonus points if it makes mob sounds
 - Can you create copper ore using assets from 1.18?
+- Can you create the Cow Juice ore as seen in the "Your First Block" tutorial?

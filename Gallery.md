@@ -1,4 +1,4 @@
-A shallow, sedimentary ravine (fallow, sedentary and serene). 
+A shallow, sedimentary ravine (fallow, sedentary, and serene). 
 
 [[/images/Gallery/2021-10-09_01.15.38.png|2021-10-09_01.15.38.png]]
 
