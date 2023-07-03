@@ -152,7 +152,7 @@ lang.en Deepslate
 lang.en_pt Tough rock
 ```
 
-By default, stone tile types convert to and substitute for vanilla stone in recipes that are replicated by Strata to include Strata's items. The same goes for cobblestones, slabs, and so forth (see `convertsTo`). According to [https://bugs.mojang.com/browse/MC-177904](https://bugs.mojang.com/browse/MC-177904), deepslate is not intended to be a replacement for stone in every recipe. Unfortunately, Strata does not have the fine-grained recipe control necessary to match the intended behaviour. If you consider the Mojang bug legitimate and unresolved, then Strata probably does what you want out-of-the-box. If you accept Mojang's stance, then you will need `convertsTo -` and a recipe configuration mod to add the exact recipes.
+By default, stone tile types convert to and substitute for vanilla stone in recipes that are replicated by Strata to include Strata's items. The same goes for cobblestones, slabs, and so forth (see `convertsTo`). According to [https://bugs.mojang.com/browse/MC-177904](https://bugs.mojang.com/browse/MC-177904), deepslate is not intended to be a replacement for stone in every recipe. Unfortunately, Strata does not have the fine-grained recipe control necessary to match the intended behaviour. If you consider the Mojang bug legitimate and unresolved, then Strata probably does what you want out-of-the-box. If you accept Mojang's stance, then you will need `convertsTo -` and `convertsToIn ...` where applicable.
 
 For secondary tile types, add
 
