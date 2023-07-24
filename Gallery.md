@@ -10,6 +10,10 @@ An igneous intrusion of breccia into diorite with molybdenite (black/white) and 
 
 [[/images/Gallery/2021-09-21_20.19.10.png|2021-09-21_20.19.10.png]]
 
+AE2 and AS compatible ores in mudstone and as Geolosys-like samples next to the originals.
+
+[[/images/Gallery/2023-07-06_02.48.00.png|2023-07-06_02.48.00.png]]
+
 The duality of coal.
 
 [[/images/Gallery/2021-09-20_00.13.57.png|2021-09-20_00.13.57.png]]
